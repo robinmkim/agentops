@@ -1,0 +1,50 @@
+{
+  "service_requests_311": {
+    "rows": 6000,
+    "sha256": "3a966408bd71c95eb14b84209c406f42e0c690e0d3e7106dc2907a79547c60fd"
+  },
+  "restaurant_inspections": {
+    "rows": 2697,
+    "sha256": "a79d1fcbc3eb25f35ff197f2fc1337ecc5fcd8ceea9792f1a17e7b64f8d2a97e"
+  },
+  "motor_vehicle_collisions": {
+    "rows": 4000,
+    "sha256": "e1da7d8dcbf4fba2e50f46dc43d4018180b9b2481d884f39388cec71b43b2455"
+  },
+  "nypd_complaints": {
+    "rows": 4000,
+    "sha256": "18d49b299745cbad54a62a7042fc4457086c44aab65ce1435a6e02da5d260439"
+  },
+  "dob_permits": {
+    "rows": 2500,
+    "sha256": "3f4ff3e1e52e74452c8057b79fb94b9768eeafeda33e7c6a2dedf6194ee07ac5"
+  },
+  "hpd_violations": {
+    "rows": 4000,
+    "sha256": "72c853521ff3d860b04de92b20e25137b2e9f4911e7424349db80af94164355e"
+  },
+  "street_trees": {
+    "rows": 5000,
+    "sha256": "af4c04b71762b4594fa1274f21a31d01fd4b45e062b079dcc58e63de74e3e31c"
+  },
+  "property_sales": {
+    "rows": 2500,
+    "sha256": "1ab42336fc81defe30f2c5887a80615e8d98388e0084bb2a7ee81123cd521411"
+  },
+  "high_schools": {
+    "rows": 400,
+    "sha256": "466a044735b019653126df338aa8ac9894fdef81dc7f146b336113f075b94273"
+  },
+  "subway_ridership": {
+    "rows": 14640,
+    "sha256": "f90cc30df4b86971432c34c70fcef459833a463a97da5f69b6d578bcbc955c67"
+  },
+  "film_permits": {
+    "rows": 1500,
+    "sha256": "f7d88b931161ea8b419dae9d0d3e3144cafd3c9c6d9d324087adad429f0f5db6"
+  },
+  "business_licenses": {
+    "rows": 2500,
+    "sha256": "a6d666ecd29462e70814f8657b388b666e2cde606a43a2c4419c7a165e6005c1"
+  }
+}

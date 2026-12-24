@@ -1,0 +1,912 @@
+{
+ "at": "2026-12-23T22:44:29+00:00",
+ "split": "dev",
+ "category": null,
+ "provider": "offline",
+ "simulated_llm_ms": 0,
+ "code": "c23b8f03719b",
+ "machine": {
+  "cpu": "Apple M1 Pro",
+  "os": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.12.4"
+ },
+ "comparison": {
+  "a": "baseline",
+  "b": "enhanced",
+  "only_a": 1,
+  "only_b": 25,
+  "mcnemar_p": 8.046627044677734e-07
+ },
+ "results": [
+  {
+   "mode": "baseline",
+   "n": 50,
+   "correct": 22,
+   "accuracy": 0.44,
+   "ci95": [
+    0.3116198721023534,
+    0.5769421319985648
+   ],
+   "by_category": {
+    "aggregate": [
+     5,
+     12
+    ],
+    "date": [
+     3,
+     7
+    ],
+    "group": [
+     6,
+     8
+    ],
+    "join": [
+     1,
+     3
+    ],
+    "multi": [
+     0,
+     4
+    ],
+    "ratio": [
+     4,
+     5
+    ],
+    "refuse": [
+     1,
+     3
+    ],
+    "value": [
+     2,
+     8
+    ]
+   },
+   "status": {
+    "answered": 48,
+    "refused": 2,
+    "failed": 0
+   },
+   "wrong_without_caveat": 27,
+   "latency_ms_by_pass": [
+    {
+     "p50": 13.42,
+     "p95": 19.33,
+     "mean": 14.019
+    },
+    {
+     "p50": 13.35,
+     "p95": 16.54,
+     "mean": 13.6084
+    },
+    {
+     "p50": 14.38,
+     "p95": 17.22,
+     "mean": 14.873800000000001
+    }
+   ],
+   "tokens_per_question": 872.76,
+   "tokens_estimated": true,
+   "provider_calls_per_question": 1.0,
+   "attempts_per_question": 1.0,
+   "cache_hit_rate_by_pass": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "correct_ids": [
+    "d001",
+    "d003",
+    "d004",
+    "d005",
+    "d010",
+    "d015",
+    "d016",
+    "d018",
+    "d019",
+    "d020",
+    "d023",
+    "d024",
+    "d025",
+    "d029",
+    "d030",
+    "d033",
+    "d038",
+    "d040",
+    "d041",
+    "d045",
+    "d047",
+    "d050"
+   ]
+  },
+  {
+   "mode": "baseline+foldcase",
+   "n": 50,
+   "correct": 23,
+   "accuracy": 0.46,
+   "ci95": [
+    0.3296943460178263,
+    0.5960136567161192
+   ],
+   "by_category": {
+    "aggregate": [
+     5,
+     12
+    ],
+    "date": [
+     3,
+     7
+    ],
+    "group": [
+     6,
+     8
+    ],
+    "join": [
+     1,
+     3
+    ],
+    "multi": [
+     0,
+     4
+    ],
+    "ratio": [
+     4,
+     5
+    ],
+    "refuse": [
+     1,
+     3
+    ],
+    "value": [
+     3,
+     8
+    ]
+   },
+   "status": {
+    "answered": 48,
+    "refused": 2,
+    "failed": 0
+   },
+   "wrong_without_caveat": 26,
+   "latency_ms_by_pass": [
+    {
+     "p50": 13.95,
+     "p95": 19.6,
+     "mean": 14.7666
+    },
+    {
+     "p50": 15.01,
+     "p95": 19.66,
+     "mean": 15.523599999999998
+    },
+    {
+     "p50": 14.68,
+     "p95": 18.99,
+     "mean": 14.948599999999999
+    }
+   ],
+   "tokens_per_question": 872.76,
+   "tokens_estimated": true,
+   "provider_calls_per_question": 1.0,
+   "attempts_per_question": 1.0,
+   "cache_hit_rate_by_pass": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "correct_ids": [
+    "d001",
+    "d003",
+    "d004",
+    "d005",
+    "d010",
+    "d015",
+    "d016",
+    "d018",
+    "d019",
+    "d020",
+    "d023",
+    "d024",
+    "d025",
+    "d029",
+    "d030",
+    "d033",
+    "d038",
+    "d040",
+    "d041",
+    "d045",
+    "d047",
+    "d049",
+    "d050"
+   ]
+  },
+  {
+   "mode": "baseline+vector",
+   "n": 50,
+   "correct": 23,
+   "accuracy": 0.46,
+   "ci95": [
+    0.3296943460178263,
+    0.5960136567161192
+   ],
+   "by_category": {
+    "aggregate": [
+     5,
+     12
+    ],
+    "date": [
+     4,
+     7
+    ],
+    "group": [
+     6,
+     8
+    ],
+    "join": [
+     1,
+     3
+    ],
+    "multi": [
+     0,
+     4
+    ],
+    "ratio": [
+     4,
+     5
+    ],
+    "refuse": [
+     1,
+     3
+    ],
+    "value": [
+     2,
+     8
+    ]
+   },
+   "status": {
+    "answered": 48,
+    "refused": 2,
+    "failed": 0
+   },
+   "wrong_without_caveat": 26,
+   "latency_ms_by_pass": [
+    {
+     "p50": 24.78,
+     "p95": 29.65,
+     "mean": 24.744600000000002
+    },
+    {
+     "p50": 24.31,
+     "p95": 29.94,
+     "mean": 24.546
+    },
+    {
+     "p50": 24.41,
+     "p95": 30.74,
+     "mean": 24.272199999999998
+    }
+   ],
+   "tokens_per_question": 789.7,
+   "tokens_estimated": true,
+   "provider_calls_per_question": 1.0,
+   "attempts_per_question": 1.0,
+   "cache_hit_rate_by_pass": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "correct_ids": [
+    "d001",
+    "d003",
+    "d004",
+    "d010",
+    "d012",
+    "d015",
+    "d016",
+    "d018",
+    "d019",
+    "d020",
+    "d023",
+    "d024",
+    "d025",
+    "d029",
+    "d030",
+    "d033",
+    "d034",
+    "d038",
+    "d040",
+    "d041",
+    "d045",
+    "d047",
+    "d050"
+   ]
+  },
+  {
+   "mode": "baseline+planner",
+   "n": 50,
+   "correct": 25,
+   "accuracy": 0.5,
+   "ci95": [
+    0.36644286412332855,
+    0.6335571358766714
+   ],
+   "by_category": {
+    "aggregate": [
+     5,
+     12
+    ],
+    "date": [
+     3,
+     7
+    ],
+    "group": [
+     6,
+     8
+    ],
+    "join": [
+     1,
+     3
+    ],
+    "multi": [
+     2,
+     4
+    ],
+    "ratio": [
+     4,
+     5
+    ],
+    "refuse": [
+     2,
+     3
+    ],
+    "value": [
+     2,
+     8
+    ]
+   },
+   "status": {
+    "answered": 47,
+    "refused": 3,
+    "failed": 0
+   },
+   "wrong_without_caveat": 24,
+   "latency_ms_by_pass": [
+    {
+     "p50": 13.38,
+     "p95": 23.29,
+     "mean": 14.0348
+    },
+    {
+     "p50": 15.68,
+     "p95": 34.38,
+     "mean": 17.7068
+    },
+    {
+     "p50": 13.47,
+     "p95": 24.51,
+     "mean": 14.512
+    }
+   ],
+   "tokens_per_question": 1152.22,
+   "tokens_estimated": true,
+   "provider_calls_per_question": 2.06,
+   "attempts_per_question": 1.06,
+   "cache_hit_rate_by_pass": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "correct_ids": [
+    "d001",
+    "d003",
+    "d004",
+    "d005",
+    "d010",
+    "d011",
+    "d013",
+    "d015",
+    "d016",
+    "d018",
+    "d019",
+    "d020",
+    "d023",
+    "d024",
+    "d025",
+    "d029",
+    "d030",
+    "d033",
+    "d037",
+    "d038",
+    "d040",
+    "d041",
+    "d045",
+    "d047",
+    "d050"
+   ]
+  },
+  {
+   "mode": "baseline+critic",
+   "n": 50,
+   "correct": 35,
+   "accuracy": 0.7,
+   "ci95": [
+    0.562493877226366,
+    0.8089661091039063
+   ],
+   "by_category": {
+    "aggregate": [
+     8,
+     12
+    ],
+    "date": [
+     5,
+     7
+    ],
+    "group": [
+     7,
+     8
+    ],
+    "join": [
+     2,
+     3
+    ],
+    "multi": [
+     0,
+     4
+    ],
+    "ratio": [
+     5,
+     5
+    ],
+    "refuse": [
+     1,
+     3
+    ],
+    "value": [
+     7,
+     8
+    ]
+   },
+   "status": {
+    "answered": 48,
+    "refused": 2,
+    "failed": 0
+   },
+   "wrong_without_caveat": 3,
+   "latency_ms_by_pass": [
+    {
+     "p50": 38.17,
+     "p95": 76.41,
+     "mean": 43.4348
+    },
+    {
+     "p50": 38.17,
+     "p95": 77.08,
+     "mean": 43.0748
+    },
+    {
+     "p50": 36.94,
+     "p95": 71.76,
+     "mean": 40.6826
+    }
+   ],
+   "tokens_per_question": 1634.12,
+   "tokens_estimated": true,
+   "provider_calls_per_question": 3.0,
+   "attempts_per_question": 1.56,
+   "cache_hit_rate_by_pass": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "correct_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005",
+    "d007",
+    "d008",
+    "d009",
+    "d010",
+    "d014",
+    "d015",
+    "d016",
+    "d017",
+    "d018",
+    "d019",
+    "d020",
+    "d021",
+    "d023",
+    "d024",
+    "d025",
+    "d026",
+    "d029",
+    "d030",
+    "d031",
+    "d033",
+    "d038",
+    "d040",
+    "d041",
+    "d042",
+    "d043",
+    "d044",
+    "d045",
+    "d047",
+    "d049",
+    "d050"
+   ]
+  },
+  {
+   "mode": "enhanced-cache",
+   "n": 50,
+   "correct": 46,
+   "accuracy": 0.92,
+   "ci95": [
+    0.8116149745493629,
+    0.9684509967442093
+   ],
+   "by_category": {
+    "aggregate": [
+     11,
+     12
+    ],
+    "date": [
+     7,
+     7
+    ],
+    "group": [
+     7,
+     8
+    ],
+    "join": [
+     2,
+     3
+    ],
+    "multi": [
+     4,
+     4
+    ],
+    "ratio": [
+     5,
+     5
+    ],
+    "refuse": [
+     2,
+     3
+    ],
+    "value": [
+     8,
+     8
+    ]
+   },
+   "status": {
+    "answered": 48,
+    "refused": 2,
+    "failed": 0
+   },
+   "wrong_without_caveat": 0,
+   "latency_ms_by_pass": [
+    {
+     "p50": 49.26,
+     "p95": 78.54,
+     "mean": 46.920199999999994
+    },
+    {
+     "p50": 45.78,
+     "p95": 77.71,
+     "mean": 46.256400000000006
+    },
+    {
+     "p50": 46.58,
+     "p95": 76.17,
+     "mean": 45.7306
+    }
+   ],
+   "tokens_per_question": 1720.14,
+   "tokens_estimated": true,
+   "provider_calls_per_question": 4.02,
+   "attempts_per_question": 1.54,
+   "cache_hit_rate_by_pass": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "correct_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d006",
+    "d007",
+    "d008",
+    "d009",
+    "d010",
+    "d011",
+    "d012",
+    "d013",
+    "d014",
+    "d015",
+    "d016",
+    "d017",
+    "d018",
+    "d019",
+    "d020",
+    "d021",
+    "d022",
+    "d023",
+    "d024",
+    "d025",
+    "d026",
+    "d027",
+    "d029",
+    "d030",
+    "d031",
+    "d032",
+    "d033",
+    "d034",
+    "d037",
+    "d038",
+    "d039",
+    "d040",
+    "d041",
+    "d042",
+    "d043",
+    "d044",
+    "d045",
+    "d046",
+    "d047",
+    "d048",
+    "d049",
+    "d050"
+   ]
+  },
+  {
+   "mode": "enhanced-parallel",
+   "n": 50,
+   "correct": 46,
+   "accuracy": 0.92,
+   "ci95": [
+    0.8116149745493629,
+    0.9684509967442093
+   ],
+   "by_category": {
+    "aggregate": [
+     11,
+     12
+    ],
+    "date": [
+     7,
+     7
+    ],
+    "group": [
+     7,
+     8
+    ],
+    "join": [
+     2,
+     3
+    ],
+    "multi": [
+     4,
+     4
+    ],
+    "ratio": [
+     5,
+     5
+    ],
+    "refuse": [
+     2,
+     3
+    ],
+    "value": [
+     8,
+     8
+    ]
+   },
+   "status": {
+    "answered": 48,
+    "refused": 2,
+    "failed": 0
+   },
+   "wrong_without_caveat": 0,
+   "latency_ms_by_pass": [
+    {
+     "p50": 32.27,
+     "p95": 50.96,
+     "mean": 34.452
+    },
+    {
+     "p50": 12.45,
+     "p95": 19.4,
+     "mean": 12.659600000000001
+    },
+    {
+     "p50": 11.65,
+     "p95": 20.24,
+     "mean": 12.7444
+    }
+   ],
+   "tokens_per_question": 1720.14,
+   "tokens_estimated": true,
+   "provider_calls_per_question": 4.02,
+   "attempts_per_question": 1.54,
+   "cache_hit_rate_by_pass": [
+    0.7168338907469343,
+    1.0,
+    1.0
+   ],
+   "correct_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d006",
+    "d007",
+    "d008",
+    "d009",
+    "d010",
+    "d011",
+    "d012",
+    "d013",
+    "d014",
+    "d015",
+    "d016",
+    "d017",
+    "d018",
+    "d019",
+    "d020",
+    "d021",
+    "d022",
+    "d023",
+    "d024",
+    "d025",
+    "d026",
+    "d027",
+    "d029",
+    "d030",
+    "d031",
+    "d032",
+    "d033",
+    "d034",
+    "d037",
+    "d038",
+    "d039",
+    "d040",
+    "d041",
+    "d042",
+    "d043",
+    "d044",
+    "d045",
+    "d046",
+    "d047",
+    "d048",
+    "d049",
+    "d050"
+   ]
+  },
+  {
+   "mode": "enhanced",
+   "n": 50,
+   "correct": 46,
+   "accuracy": 0.92,
+   "ci95": [
+    0.8116149745493629,
+    0.9684509967442093
+   ],
+   "by_category": {
+    "aggregate": [
+     11,
+     12
+    ],
+    "date": [
+     7,
+     7
+    ],
+    "group": [
+     7,
+     8
+    ],
+    "join": [
+     2,
+     3
+    ],
+    "multi": [
+     4,
+     4
+    ],
+    "ratio": [
+     5,
+     5
+    ],
+    "refuse": [
+     2,
+     3
+    ],
+    "value": [
+     8,
+     8
+    ]
+   },
+   "status": {
+    "answered": 48,
+    "refused": 2,
+    "failed": 0
+   },
+   "wrong_without_caveat": 0,
+   "latency_ms_by_pass": [
+    {
+     "p50": 32.77,
+     "p95": 54.32,
+     "mean": 33.065599999999996
+    },
+    {
+     "p50": 12.37,
+     "p95": 20.51,
+     "mean": 13.4002
+    },
+    {
+     "p50": 13.01,
+     "p95": 20.68,
+     "mean": 13.7082
+    }
+   ],
+   "tokens_per_question": 1720.14,
+   "tokens_estimated": true,
+   "provider_calls_per_question": 4.02,
+   "attempts_per_question": 1.54,
+   "cache_hit_rate_by_pass": [
+    0.7168338907469343,
+    1.0,
+    1.0
+   ],
+   "correct_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d006",
+    "d007",
+    "d008",
+    "d009",
+    "d010",
+    "d011",
+    "d012",
+    "d013",
+    "d014",
+    "d015",
+    "d016",
+    "d017",
+    "d018",
+    "d019",
+    "d020",
+    "d021",
+    "d022",
+    "d023",
+    "d024",
+    "d025",
+    "d026",
+    "d027",
+    "d029",
+    "d030",
+    "d031",
+    "d032",
+    "d033",
+    "d034",
+    "d037",
+    "d038",
+    "d039",
+    "d040",
+    "d041",
+    "d042",
+    "d043",
+    "d044",
+    "d045",
+    "d046",
+    "d047",
+    "d048",
+    "d049",
+    "d050"
+   ]
+  }
+ ]
+}

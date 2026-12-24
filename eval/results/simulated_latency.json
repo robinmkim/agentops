@@ -1,0 +1,106 @@
+{
+ "at": "2026-12-23T22:46:11+00:00",
+ "split": "dev",
+ "category": "multi",
+ "provider": "offline",
+ "simulated_llm_ms": 300.0,
+ "code": "c23b8f03719b",
+ "machine": {
+  "cpu": "Apple M1 Pro",
+  "os": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.12.4"
+ },
+ "comparison": {
+  "a": "enhanced-parallel",
+  "b": "enhanced",
+  "only_a": 0,
+  "only_b": 0,
+  "mcnemar_p": 1.0
+ },
+ "results": [
+  {
+   "mode": "enhanced-parallel",
+   "n": 4,
+   "correct": 4,
+   "accuracy": 1.0,
+   "ci95": [
+    0.5100999795960008,
+    1.0
+   ],
+   "by_category": {
+    "multi": [
+     4,
+     4
+    ]
+   },
+   "status": {
+    "answered": 4,
+    "refused": 0,
+    "failed": 0
+   },
+   "wrong_without_caveat": 0,
+   "latency_ms_by_pass": [
+    {
+     "p50": 1654.27,
+     "p95": 2267.97,
+     "mean": 1937.0874999999999
+    }
+   ],
+   "tokens_per_question": 2646.25,
+   "tokens_estimated": true,
+   "provider_calls_per_question": 6.0,
+   "attempts_per_question": 2.5,
+   "cache_hit_rate_by_pass": [
+    0.2727272727272727
+   ],
+   "correct_ids": [
+    "d013",
+    "d022",
+    "d037",
+    "d039"
+   ]
+  },
+  {
+   "mode": "enhanced",
+   "n": 4,
+   "correct": 4,
+   "accuracy": 1.0,
+   "ci95": [
+    0.5100999795960008,
+    1.0
+   ],
+   "by_category": {
+    "multi": [
+     4,
+     4
+    ]
+   },
+   "status": {
+    "answered": 4,
+    "refused": 0,
+    "failed": 0
+   },
+   "wrong_without_caveat": 0,
+   "latency_ms_by_pass": [
+    {
+     "p50": 1045.35,
+     "p95": 1618.07,
+     "mean": 1309.2575
+    }
+   ],
+   "tokens_per_question": 2646.25,
+   "tokens_estimated": true,
+   "provider_calls_per_question": 6.0,
+   "attempts_per_question": 2.5,
+   "cache_hit_rate_by_pass": [
+    0.2727272727272727
+   ],
+   "correct_ids": [
+    "d013",
+    "d022",
+    "d037",
+    "d039"
+   ]
+  }
+ ]
+}

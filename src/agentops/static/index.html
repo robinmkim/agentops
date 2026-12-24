@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AgentOps data analyst</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<header>
+  <h1>AgentOps</h1>
+  <p>Ask about 12 synthetic tables shaped like NYC Open Data. The numbers are made up; they don't describe the real city.</p>
+</header>
+<div class="layout">
+  <main>
+    <form id="form">
+      <label for="q">Your question</label>
+      <div class="row">
+        <input id="q" name="q" maxlength="500" minlength="3" required autocomplete="off"
+               value="How many rodent complaints were there in the Bronx in 2023, and which cuisine has the most restaurants?">
+        <button id="go" type="submit">Ask</button>
+      </div>
+      <fieldset>
+        <legend>Workflow</legend>
+        <label><input type="radio" name="mode" value="enhanced" checked> Planner, SQL agent and critic</label>
+        <label><input type="radio" name="mode" value="baseline"> Baseline, one draft</label>
+      </fieldset>
+    </form>
+    <div id="examples" class="examples" aria-label="Example questions"></div>
+    <section id="out" aria-live="polite"></section>
+  </main>
+  <aside>
+    <h2>Tables</h2>
+    <div id="schema"></div>
+  </aside>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>

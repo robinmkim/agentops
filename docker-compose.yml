@@ -1,0 +1,36 @@
+# Local demo only. Ports are published on 127.0.0.1, never on all interfaces.
+name: agentops
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_DB: agentops
+      POSTGRES_USER: agentops_owner
+      POSTGRES_PASSWORD: ${DB_OWNER_PASSWORD:?run scripts/setup.sh first}
+    ports: ["127.0.0.1:${DB_PORT:-5433}:5432"]
+    volumes: ["agentops-db:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U agentops_owner -d agentops"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+  # `docker compose --profile app up --build` also runs the API in a container.
+  app:
+    profiles: ["app"]
+    build: .
+    environment:
+      DB_HOST: db
+      DB_PORT: "5432"
+      DB_OWNER_PASSWORD: ${DB_OWNER_PASSWORD}
+      DB_READER_PASSWORD: ${DB_READER_PASSWORD}
+      API_KEY: ${API_KEY:-}
+      LLM_PROVIDER: ${LLM_PROVIDER:-offline}
+    ports: ["127.0.0.1:${APP_PORT:-8000}:8000"]
+    depends_on:
+      db: {condition: service_healthy}
+    read_only: true
+    tmpfs: ["/tmp"]
+    cap_drop: ["ALL"]
+    security_opt: ["no-new-privileges:true"]
+volumes:
+  agentops-db:
